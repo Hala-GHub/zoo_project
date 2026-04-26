@@ -1,0 +1,101 @@
+name,age,weight,born_in_captivity,date_added
+Blue-Tongued Skink,17,0.6,False,2018-03-04
+Grant's Zebra,17,325.7,True,2018-04-02
+Golden Lion Tamarin,7,0.6,False,2018-04-24
+Asian Elephant,58,5000,False,2018-06-23
+Siberian Crane,16,5.6,False,2018-07-18
+Jaguar,3,67.8,False,2018-08-08
+Giraffe,24,1168.5,True,2018-08-17
+Colobus Monkey,5,7.5,False,2018-08-27
+African Penguin,20,3.9,True,2018-09-13
+Rodrigues Fruit Bat,3,0.3,False,2018-09-20
+White Rhinoceros,30,1949.3,False,2018-11-28
+Prevost's Squirrel,3,0.4,True,2018-12-24
+Green Anaconda,7,45.2,True,2019-01-30
+Mountain Gorilla,20,142.4,False,2019-03-18
+Bornean Orangutan II,16,40.1,True,2019-04-11
+Mandrill,3,13.8,True,2019-04-27
+Crocodile Monitor,19,20,False,2019-05-25
+American Bison,8,562.6,True,2019-05-29
+Okapi,18,277.9,True,2019-05-30
+Warthog,8,85.9,True,2019-07-11
+Chinese Giant Salamander,5,23.9,True,2019-09-22
+Scarlet Macaw,9,1.1,True,2019-10-10
+African Elephant,18,3406.6,False,2019-10-22
+Humboldt Penguin,12,4.8,False,2019-11-06
+Lar Gibbon,18,5.7,True,2019-11-11
+Ocelot,10,13.4,True,2020-02-01
+Ring-Tailed Lemur,16,3.7,False,2020-02-05
+Dall Sheep,2,60,False,2020-04-28
+Grizzly Bear,22,337.2,True,2020-05-08
+Bald Eagle,15,5.2,True,2020-09-06
+Giant Panda,12,106.3,True,2020-09-26
+Loggerhead Sea Turtle,66,200,True,2020-10-05
+Bornean Orangutan,11,41.6,True,2021-01-06
+Dromedary Camel,9,488.7,True,2021-01-10
+African Lion,2,131.0,True,2021-03-24
+Thomson's Gazelle,5,25.3,False,2021-03-28
+Common Hippopotamus,13,1685.7,True,2021-03-30
+Amur Leopard,8,56.4,False,2021-05-01
+Black Rhinoceros,6,811.3,True,2021-05-15
+Leopard,8,73.5,True,2021-06-24
+Greater Flamingo,33,3.5,True,2021-07-17
+Long-Tailed Chinchilla,6,0.6,True,2021-08-10
+Serval,20,16.8,True,2021-09-26
+Gorilla,5,70,False,2021-09-27
+North American River Otter,3,7.2,False,2021-10-06
+Snow Leopard,2,22,False,2022-01-21
+Black-Footed Ferret,2,0.6,True,2022-02-27
+Dusky Leaf Monkey,12,6.9,True,2022-03-30
+Komodo Dragon,16,56.4,False,2022-04-04
+Sun Bear,23,62.6,False,2022-05-09
+Capybara,5,48.3,True,2022-08-10
+Sloth Bear,16,112.3,True,2022-09-08
+Koala II,17,14.3,True,2022-10-12
+Dwarf Mongoose,4,0.3,True,2022-10-13
+Black-Footed Ferret II,4,0.9,True,2022-11-01
+Eastern Bongo,9,229.3,True,2022-11-21
+Meerkat,4,0.7,True,2022-11-23
+Arabian Oryx,15,94.2,True,2022-11-23
+Arctic Fox,7,8.4,True,2022-12-29
+Secretary Bird,12,4.2,False,2023-03-11
+Wolverine,13,25,True,2023-05-06
+Nile Crocodile,57,659.8,True,2023-07-04
+Sumatran Orangutan,4,30,True,2023-08-27
+Fossa,11,6.8,True,2023-10-14
+Fennec Fox,10,1.8,True,2023-10-26
+California Sea Lion,11,152.9,True,2023-11-21
+Bonobo,20,46.1,True,2024-01-12
+Gentoo Penguin,19,7.7,False,2024-04-03
+Gray Wolf,10,49.3,True,2024-05-05
+Red Panda,4,4.1,True,2024-06-09
+Brown Bear,17,282.2,True,2024-06-20
+Indian Rhinoceros,37,2523.0,False,2024-06-28
+Andean Condor,9,7.4,True,2024-07-29
+Harpy Eagle,5,4.9,False,2024-08-28
+Aldabra Giant Tortoise,66,174.4,True,2024-10-08
+Polar Bear,6,284.5,True,2024-12-14
+Wombat,15,35,False,2024-12-17
+Dhole,8,18.4,True,2024-12-27
+King Cobra,11,5.7,True,2025-01-04
+Pygmy Hippopotamus,38,270,True,2025-01-27
+Hammerhead Shark,8,165.1,False,2025-03-09
+Koala,9,7.6,False,2025-05-08
+Red Wolf,5,27.6,False,2025-05-14
+Giant Anteater,6,24.7,False,2025-05-16
+Red Kangaroo,15,87.0,False,2025-06-05
+Galapagos Tortoise,168,250,False,2025-06-25
+Cheetah,12,65,True,2025-07-01
+Asian Small-Clawed Otter,2,1.3,True,2025-07-11
+Reticulated Python,24,145.6,False,2025-07-21
+Amur Tiger,1,100,False,2025-08-14
+Melagris Warthog,7,85.3,False,2025-08-15
+Chimpanzee,2,32.9,False,2025-08-19
+Clouded Leopard,1,11,False,2025-08-24
+Moose,2,327.8,True,2025-09-12
+Lemur,13,3.3,False,2025-10-01
+Royal Bengal Tiger,7,170.0,True,2025-10-18
+Tasmanian Devil,5,11.2,True,2025-10-25
+Eclectus Parrot,4,0.4,False,2025-12-01
+Pronghorn Antelope,1,42.5,True,2025-12-19
+Lowland Tapir,25,290.9,True,2025-12-30
